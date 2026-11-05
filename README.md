@@ -4,7 +4,8 @@ Code, results and paper sources for **"SAI: Toward Sensor-Adaptive Inference by 
 
 > **Position.** In tiered agents (a small model beside the sensor plus larger remote models, tools or peers), *consultation is a first-class, learned, constrained action*: for every sensing event the agent decides **whether** to ask, **whom**, and **how much evidence** to send, weighing latency, energy, bandwidth, privacy and risk, while a **local safety reflex** guarantees critical alerts never wait for an answer.
 
-![architecture](figures/fig_arch.png)
+<img width="648" height="250" alt="image" src="https://github.com/user-attachments/assets/402833b3-37a1-4706-89de-bfba5b8440d1" />
+
 
 ## What SAI does
 
