@@ -12,7 +12,7 @@ Code, results and paper sources for **"SAI: Toward Sensor-Adaptive Inference by 
 - **9 execution plans:** `local`, `safe`, `edge_{feat,emb,key}`, `cloud_{feat,emb,key,full}` (a compression ladder of the evidence sent).
 - **Utility** `U(a) = λ_task·C/η + λ_lat·L/B + λ_en·(1+2(1−b))·E/E_ref + λ_comm·bytes/bytes_full + λ_risk·1[unsafe ∨ violation]`, with λ = (8, 0.2, 0.25, 0.25, 2), η = 2.
 - **Constraints, not weights:** a privacy mask restricts flagged events to `{local, safe, edge_feat, cloud_feat}`; a safety reflex raises the local alert at local latency when P(critical) ≥ τ.
-- **Router:** 12 domain-agnostic context features, one gradient-boosted utility regressor per plan, arg-min over the feasible set (`SAI-learned`); variants `SAI-rule` and `SAI-bandit` (LinUCB).
+- **Router:** 12 domain-agnostic context features, one gradient-boosted utility regressor per plan, arg-min over the feasible set (`SAI-learned`).
 - **Paired counterfactual simulator:** the outcome of all 9 plans is computed for every decision, so policies only *select*. Network scenarios: reliable / degraded / intermittent / offline (mix 0.40/0.25/0.20/0.15), TCP goodput from the Mathis bound; a failed remote call falls back to the local prediction.
 - **Evaluation:** leave-one-group-out (5 folds) with a calibration group, 3 context seeds, paired cluster bootstrap (2000 resamples), sensitivity analyses, privacy-aware (`-P`) baselines.
 
